@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Largest Number Finder</title>
+
+<style>
+
+body{
+	margin:0;
+	padding:0;
+	font-family:Arial, sans-serif;
+	background:linear-gradient(to right,#4facfe,#00f2fe);
+	height:100vh;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+
+.container{
+	background:white;
+	padding:40px;
+	border-radius:15px;
+	box-shadow:0 0 15px rgba(0,0,0,0.2);
+	width:350px;
+	text-align:center;
+}
+
+h1{
+	color:#333;
+	margin-bottom:30px;
+}
+
+input[type="text"]{
+	width:90%;
+	padding:12px;
+	margin:10px 0;
+	border:1px solid #ccc;
+	border-radius:8px;
+	font-size:16px;
+}
+
+input[type="submit"]{
+	background:#007bff;
+	color:white;
+	border:none;
+	padding:12px 25px;
+	font-size:16px;
+	border-radius:8px;
+	cursor:pointer;
+	transition:0.3s;
+}
+
+input[type="submit"]:hover{
+	background:#0056b3;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Largest Number Finder</h1>
+
+<form action="Largest" method="get">
+
+<input type="text" name="n1" placeholder="Enter First Number">
+
+<br>
+
+<input type="text" name="n2" placeholder="Enter Second Number">
+
+<br><br>
+
+<input type="submit" value="Compare">
+
+</form>
+
+</div>
+
+</body>
+</html>
